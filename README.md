@@ -1,6 +1,6 @@
 <!--- app-name: Drupal -->
 
-# Bitnami package for Drupal
+# Bitnami package for Drupal lllll
 
 Drupal is one of the most versatile open source content management systems in the world. It is pre-configured with the Ctools and Views modules, Drush and Let's Encrypt auto-configuration support.
 
